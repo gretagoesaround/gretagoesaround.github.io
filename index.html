@@ -88,11 +88,21 @@
             margin-bottom: 45px;
         }
 
+        /* Pulsanti delle guide */
+
         .buttons {
             display: flex;
             justify-content: center;
-            gap: 18px;
+            align-items: center;
+            gap: 25px;
             flex-wrap: wrap;
+        }
+
+        .guide-with-logo {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 14px;
         }
 
         .button {
@@ -119,6 +129,21 @@
             outline-offset: 4px;
         }
 
+        /* Logo Polli on Tour */
+
+        .polli-logo {
+            width: 85px;
+            height: 85px;
+            object-fit: contain;
+            border-radius: 50%;
+            display: block;
+            transition: transform .25s ease;
+        }
+
+        .polli-logo:hover {
+            transform: rotate(-8deg) scale(1.08);
+        }
+
         footer {
             margin-top: 60px;
             color: var(--footer);
@@ -126,7 +151,7 @@
             letter-spacing: 1px;
         }
 
-        /* Pulsante fisso: versione professionale */
+        /* Pulsante fisso: profilo professionale */
 
         .reality-button {
             position: fixed;
@@ -164,6 +189,8 @@
             line-height: 1;
         }
 
+        /* Versione mobile */
+
         @media (max-width: 768px) {
             .photo {
                 width: 150px;
@@ -184,7 +211,17 @@
                 align-items: center;
             }
 
+            .guide-with-logo {
+                flex-direction: row;
+                gap: 10px;
+            }
+
             .button { width: 220px; }
+
+            .polli-logo {
+                width: 70px;
+                height: 70px;
+            }
 
             .reality-button {
                 right: 14px;
@@ -199,6 +236,7 @@
 <body>
 
     <main class="container">
+
         <img src="foto.jpg" alt="Foto di Greta" class="photo">
 
         <div class="line"></div>
@@ -210,15 +248,43 @@
         <div class="line-bottom"></div>
 
         <div class="buttons">
-            <a class="button" href="cracovia.pdf" target="_blank" rel="noopener noreferrer">
-                2 GIORNI A CRACOVIA
+
+            <!-- Guida Cracovia con logo Polli on Tour -->
+
+            <div class="guide-with-logo">
+
+                <a class="button"
+                   href="cracovia.pdf"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    2 GIORNI A CRACOVIA
+                </a>
+
+                <img
+                    src="polli-on-tour.png"
+                    alt="Polli on Tour"
+                    class="polli-logo"
+                >
+
+            </div>
+
+            <!-- Nuova guida Thailandia -->
+
+            <a class="button"
+               href="thailandia.pdf"
+               target="_blank"
+               rel="noopener noreferrer">
+                THAILANDIA
             </a>
+
         </div>
 
         <footer>@GRETAGOESAROUND</footer>
+
     </main>
 
     <!-- Collegamento al profilo professionale -->
+
     <a
         class="reality-button"
         href="https://gretap1997.github.io/"
