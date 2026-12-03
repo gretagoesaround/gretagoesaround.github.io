@@ -5,10 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Guide semplici, pratiche, talvolta inutili per chi non ha nemmeno voglia di stare a consultare ChatGPT.">
     <title>@gretagoesaround — Guide di viaggio</title>
+
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;700&display=swap" rel="stylesheet">
 
     <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
         :root {
             --ink: #35271f;
@@ -36,6 +41,8 @@
             text-align: center;
         }
 
+        /* Foto principale */
+
         .photo {
             width: 190px;
             height: 190px;
@@ -47,6 +54,8 @@
             margin: 0 auto 35px;
         }
 
+        /* Linee decorative */
+
         .line, .line-bottom {
             width: 90px;
             height: 3px;
@@ -56,7 +65,11 @@
             border-radius: 3px;
         }
 
-        .line { margin-bottom: 35px; }
+        .line {
+            margin-bottom: 35px;
+        }
+
+        /* Titoli */
 
         h1 {
             font-size: 25px;
@@ -92,10 +105,9 @@
 
         .buttons {
             display: flex;
-            justify-content: center;
+            flex-direction: column;
             align-items: center;
-            gap: 25px;
-            flex-wrap: wrap;
+            gap: 18px;
         }
 
         .guide-with-logo {
@@ -144,6 +156,8 @@
             transform: rotate(-8deg) scale(1.08);
         }
 
+        /* Footer */
+
         footer {
             margin-top: 60px;
             color: var(--footer);
@@ -189,26 +203,32 @@
             line-height: 1;
         }
 
-        /* Versione mobile */
+        /* Versione smartphone */
 
         @media (max-width: 768px) {
+
             .photo {
                 width: 150px;
                 height: 150px;
             }
 
-            h1 { font-size: 38px; }
+            h1 {
+                font-size: 38px;
+            }
 
             h2 {
                 font-size: 16px;
                 letter-spacing: 3px;
             }
 
-            .tagline { font-size: 18px; }
+            .tagline {
+                font-size: 18px;
+            }
 
             .buttons {
                 flex-direction: column;
                 align-items: center;
+                gap: 18px;
             }
 
             .guide-with-logo {
@@ -216,7 +236,9 @@
                 gap: 10px;
             }
 
-            .button { width: 220px; }
+            .button {
+                width: 220px;
+            }
 
             .polli-logo {
                 width: 70px;
@@ -230,6 +252,7 @@
                 font-size: 11px;
             }
         }
+
     </style>
 </head>
 
@@ -237,19 +260,27 @@
 
     <main class="container">
 
+        <!-- Foto di Greta -->
+
         <img src="foto.jpg" alt="Foto di Greta" class="photo">
 
         <div class="line"></div>
 
+        <!-- Titolo -->
+
         <h1>@gretagoesaround</h1>
 
-        <h2>guide semplici, pratiche, talvolta inutili per chi non ha nemmeno voglia di stare a consultare ChatGPT</h2>
+        <h2>
+            guide semplici, pratiche, talvolta inutili per chi non ha nemmeno voglia di stare a consultare ChatGPT
+        </h2>
 
         <div class="line-bottom"></div>
 
+        <!-- Guide di viaggio -->
+
         <div class="buttons">
 
-            <!-- Guida Cracovia con logo Polli on Tour -->
+            <!-- Cracovia con logo Polli on Tour -->
 
             <div class="guide-with-logo">
 
@@ -268,7 +299,7 @@
 
             </div>
 
-            <!-- Nuova guida Thailandia -->
+            <!-- Thailandia sotto Cracovia -->
 
             <a class="button"
                href="thailandia.pdf"
@@ -279,7 +310,11 @@
 
         </div>
 
-        <footer>@GRETAGOESAROUND</footer>
+        <!-- Footer -->
+
+        <footer>
+            @GRETAGOESAROUND
+        </footer>
 
     </main>
 
