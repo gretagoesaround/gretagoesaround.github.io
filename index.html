@@ -45,8 +45,6 @@
             text-align: center;
         }
 
-        /* Foto principale */
-
         .photo {
             width: 190px;
             height: 190px;
@@ -57,8 +55,6 @@
             display: block;
             margin: 0 auto 35px;
         }
-
-        /* Linee decorative */
 
         .line,
         .line-bottom {
@@ -73,8 +69,6 @@
         .line {
             margin-bottom: 35px;
         }
-
-        /* Titoli */
 
         h1 {
             font-size: 25px;
@@ -106,16 +100,12 @@
             margin-bottom: 45px;
         }
 
-        /* Pulsanti delle guide */
-
         .buttons {
             display: flex;
             flex-direction: column;
             align-items: center;
             gap: 35px;
         }
-
-        /* Cracovia: pulsante centrato e logo a destra */
 
         .guide-with-logo {
             position: relative;
@@ -150,8 +140,6 @@
             outline-offset: 4px;
         }
 
-        /* Logo Polli on Tour */
-
         .polli-logo {
             position: absolute;
             left: calc(50% + 155px);
@@ -166,8 +154,6 @@
         .polli-logo:hover {
             transform: rotate(-8deg) scale(1.08);
         }
-
-        /* Pulsanti Cambogia */
 
         .cambogia-buttons {
             display: flex;
@@ -187,7 +173,10 @@
             font-weight: 500;
             letter-spacing: .5px;
             transition: all .25s ease;
-            display: inline-block;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
             min-width: 145px;
             text-align: center;
         }
@@ -202,7 +191,12 @@
             outline-offset: 4px;
         }
 
-        /* Footer */
+        .ig-logo {
+            width: 17px;
+            height: 17px;
+            object-fit: contain;
+            flex-shrink: 0;
+        }
 
         footer {
             margin-top: 60px;
@@ -210,8 +204,6 @@
             font-size: 14px;
             letter-spacing: 1px;
         }
-
-        /* Pulsante fisso: profilo professionale */
 
         .reality-button {
             position: fixed;
@@ -248,8 +240,6 @@
             font-size: 16px;
             line-height: 1;
         }
-
-        /* Versione smartphone e tablet */
 
         @media (max-width: 768px) {
 
@@ -302,6 +292,11 @@
                 font-size: 12px;
             }
 
+            .ig-logo {
+                width: 16px;
+                height: 16px;
+            }
+
             .reality-button {
                 right: 14px;
                 bottom: 14px;
@@ -309,8 +304,6 @@
                 font-size: 11px;
             }
         }
-
-        /* Smartphone più piccoli */
 
         @media (max-width: 400px) {
 
@@ -329,6 +322,11 @@
                 padding: 13px 12px;
                 font-size: 11px;
             }
+
+            .ig-logo {
+                width: 14px;
+                height: 14px;
+            }
         }
 
     </style>
@@ -338,8 +336,6 @@
 
     <main class="container">
 
-        <!-- Foto di Greta -->
-
         <img
             src="foto.jpg"
             alt="Foto di Greta"
@@ -347,8 +343,6 @@
         >
 
         <div class="line"></div>
-
-        <!-- Titolo -->
 
         <h1>@gretagoesaround</h1>
 
@@ -358,11 +352,7 @@
 
         <div class="line-bottom"></div>
 
-        <!-- Guide di viaggio -->
-
         <div class="buttons">
-
-            <!-- Cracovia con logo Polli on Tour -->
 
             <div class="guide-with-logo">
 
@@ -383,8 +373,6 @@
 
             </div>
 
-            <!-- Thailandia -->
-
             <a
                 class="button"
                 href="thailandia.pdf"
@@ -394,8 +382,6 @@
                 THAILANDIA
             </a>
 
-            <!-- Cambogia: storie in evidenza Instagram -->
-
             <div class="cambogia-buttons">
 
                 <a
@@ -404,6 +390,7 @@
                     target="_blank"
                     rel="noopener noreferrer"
                 >
+                    <img src="iglogo.jpg" alt="" class="ig-logo">
                     CAMBOGIA PT. I
                 </a>
 
@@ -413,6 +400,7 @@
                     target="_blank"
                     rel="noopener noreferrer"
                 >
+                    <img src="iglogo.jpg" alt="" class="ig-logo">
                     CAMBOGIA PT. II
                 </a>
 
@@ -420,15 +408,11 @@
 
         </div>
 
-        <!-- Footer -->
-
         <footer>
             @GRETAGOESAROUND
         </footer>
 
     </main>
-
-    <!-- Collegamento al profilo professionale -->
 
     <a
         class="reality-button"
