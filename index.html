@@ -167,6 +167,41 @@
             transform: rotate(-8deg) scale(1.08);
         }
 
+        /* Pulsanti Cambogia */
+
+        .cambogia-buttons {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .cambogia-button {
+            background: var(--accent);
+            color: white;
+            text-decoration: none;
+            padding: 15px 25px;
+            border-radius: 30px;
+            font-size: 13px;
+            font-weight: 500;
+            letter-spacing: .5px;
+            transition: all .25s ease;
+            display: inline-block;
+            min-width: 145px;
+            text-align: center;
+        }
+
+        .cambogia-button:hover {
+            background: var(--accent-hover);
+            transform: translateY(-2px);
+        }
+
+        .cambogia-button:focus-visible {
+            outline: 3px solid var(--ink);
+            outline-offset: 4px;
+        }
+
         /* Footer */
 
         footer {
@@ -257,6 +292,16 @@
                 height: 65px;
             }
 
+            .cambogia-buttons {
+                gap: 10px;
+            }
+
+            .cambogia-button {
+                min-width: 135px;
+                padding: 14px 18px;
+                font-size: 12px;
+            }
+
             .reality-button {
                 right: 14px;
                 bottom: 14px;
@@ -275,6 +320,15 @@
                 height: 52px;
             }
 
+            .cambogia-buttons {
+                gap: 8px;
+            }
+
+            .cambogia-button {
+                min-width: 125px;
+                padding: 13px 12px;
+                font-size: 11px;
+            }
         }
 
     </style>
@@ -329,7 +383,7 @@
 
             </div>
 
-            <!-- Thailandia centrato sotto Cracovia -->
+            <!-- Thailandia -->
 
             <a
                 class="button"
@@ -339,6 +393,30 @@
             >
                 THAILANDIA
             </a>
+
+            <!-- Cambogia: storie in evidenza Instagram -->
+
+            <div class="cambogia-buttons">
+
+                <a
+                    class="cambogia-button"
+                    href="https://www.instagram.com/s/aGlnaGxpZ2h0OjE4MTI5MTUyNzMxNDEyMzQz?fqnt=MnIxMTduZmI2d3dz"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    CAMBOGIA PT. I
+                </a>
+
+                <a
+                    class="cambogia-button"
+                    href="https://www.instagram.com/s/aGlnaGxpZ2h0OjE4NDk3OTQwMDg1MDM3MTM3?lqvp=MWEyeTlsZGgwdWppOQ=="
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    CAMBOGIA PT. II
+                </a>
+
+            </div>
 
         </div>
 
