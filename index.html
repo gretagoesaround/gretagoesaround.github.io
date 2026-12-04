@@ -56,8 +56,7 @@
             margin: 0 auto 35px;
         }
 
-        .line,
-        .line-bottom {
+        .line {
             width: 90px;
             height: 3px;
             background: var(--accent);
@@ -66,7 +65,8 @@
             border-radius: 3px;
         }
 
-        .line {
+        .line-top {
+            margin-top: 35px;
             margin-bottom: 35px;
         }
 
@@ -77,27 +77,14 @@
             color: var(--ink);
         }
 
-        h2 {
-            margin-top: 34px;
-            font-size: 20px;
-            font-weight: 500;
-            color: var(--accent);
-            letter-spacing: 5px;
-            text-transform: uppercase;
-        }
-
-        .tagline {
+        .intro-text {
             margin: 35px auto;
             max-width: 650px;
             color: var(--muted);
             font-size: 22px;
             font-style: italic;
             line-height: 1.6;
-        }
-
-        .line-bottom {
-            margin-top: 35px;
-            margin-bottom: 45px;
+            text-align: center;
         }
 
         .buttons {
@@ -160,6 +147,7 @@
             flex-direction: column;
             align-items: center;
             gap: 20px;
+            margin-top: 0;
         }
 
         .cambogia-line {
@@ -170,11 +158,14 @@
         }
 
         .cambogia-intro {
+            margin: 0;
+            max-width: 650px;
             color: var(--muted);
-            font-size: 16px;
+            font-size: 22px;
+            font-style: italic;
             font-weight: 400;
             text-align: center;
-            line-height: 1.5;
+            line-height: 1.6;
         }
 
         .cambogia-buttons {
@@ -214,8 +205,8 @@
         }
 
         .ig-logo {
-            width: 17px;
-            height: 17px;
+            width: 20px;
+            height: 20px;
             object-fit: contain;
             flex-shrink: 0;
         }
@@ -274,12 +265,8 @@
                 font-size: 38px;
             }
 
-            h2 {
-                font-size: 16px;
-                letter-spacing: 3px;
-            }
-
-            .tagline {
+            .intro-text,
+            .cambogia-intro {
                 font-size: 18px;
             }
 
@@ -308,10 +295,6 @@
                 gap: 18px;
             }
 
-            .cambogia-intro {
-                font-size: 15px;
-            }
-
             .cambogia-buttons {
                 gap: 10px;
             }
@@ -320,11 +303,6 @@
                 min-width: 135px;
                 padding: 14px 18px;
                 font-size: 12px;
-            }
-
-            .ig-logo {
-                width: 16px;
-                height: 16px;
             }
 
             .reality-button {
@@ -352,11 +330,6 @@
                 padding: 13px 12px;
                 font-size: 11px;
             }
-
-            .ig-logo {
-                width: 20px;
-                height: 20px;
-            }
         }
 
     </style>
@@ -372,15 +345,13 @@
             class="photo"
         >
 
-        <div class="line"></div>
-
         <h1>@gretagoesaround</h1>
 
-        <h2>
-            guide semplici, pratiche, talvolta inutili per chi non ha nemmeno voglia di stare a consultare ChatGPT
-        </h2>
+        <div class="line line-top"></div>
 
-        <div class="line-bottom"></div>
+        <p class="intro-text">
+            guide semplici, pratiche, talvolta inutili per chi non ha nemmeno voglia di stare a consultare ChatGPT
+        </p>
 
         <div class="buttons">
 
