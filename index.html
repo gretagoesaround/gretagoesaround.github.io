@@ -12,7 +12,6 @@
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;700&display=swap" rel="stylesheet">
 
     <style>
-
         * {
             margin: 0;
             padding: 0;
@@ -77,14 +76,25 @@
             color: var(--ink);
         }
 
-        .intro-text {
-            margin: 35px auto;
+        /* Stile identico per entrambi i testi introduttivi */
+        .intro-text,
+        .cambogia-intro {
             max-width: 650px;
-            color: var(--muted);
-            font-size: 22px;
-            font-style: italic;
-            line-height: 1.6;
+            color: var(--accent);
+            font-size: 20px;
+            font-weight: 500;
+            letter-spacing: 5px;
+            text-transform: uppercase;
             text-align: center;
+            line-height: 1.6;
+        }
+
+        .intro-text {
+            margin: 34px auto;
+        }
+
+        .cambogia-intro {
+            margin: 0;
         }
 
         .buttons {
@@ -155,17 +165,6 @@
             height: 3px;
             background: var(--accent);
             border-radius: 3px;
-        }
-
-        .cambogia-intro {
-            margin: 0;
-            max-width: 650px;
-            color: var(--muted);
-            font-size: 22px;
-            font-style: italic;
-            font-weight: 400;
-            text-align: center;
-            line-height: 1.6;
         }
 
         .cambogia-buttons {
@@ -255,7 +254,6 @@
         }
 
         @media (max-width: 768px) {
-
             .photo {
                 width: 150px;
                 height: 150px;
@@ -267,7 +265,8 @@
 
             .intro-text,
             .cambogia-intro {
-                font-size: 18px;
+                font-size: 16px;
+                letter-spacing: 3px;
             }
 
             .buttons {
@@ -314,7 +313,6 @@
         }
 
         @media (max-width: 400px) {
-
             .polli-logo {
                 left: calc(50% + 112px);
                 width: 52px;
@@ -331,7 +329,6 @@
                 font-size: 11px;
             }
         }
-
     </style>
 </head>
 
@@ -350,7 +347,7 @@
         <div class="line line-top"></div>
 
         <p class="intro-text">
-            guide semplici, pratiche, talvolta inutili per chi non ha nemmeno voglia di stare a consultare ChatGPT
+            GUIDE SEMPLICI, PRATICHE, TALVOLTA INUTILI PER CHI NON HA NEMMENO VOGLIA DI STARE A CONSULTARE CHATGPT
         </p>
 
         <div class="buttons">
@@ -388,7 +385,7 @@
                 <div class="cambogia-line"></div>
 
                 <p class="cambogia-intro">
-                    Qui sotto la mia prima avventura in solitaria:
+                    QUI SOTTO LA MIA PRIMA AVVENTURA IN SOLITARIA:
                 </p>
 
                 <div class="cambogia-buttons">
